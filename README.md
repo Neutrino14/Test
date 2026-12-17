@@ -1,3 +1,6 @@
+# `core_libs::tracker`
+Biblioteca C++ para tracking de objetos mediante OpenCV. Incluye los backends
+CSRT, KCF y MOSSE, una fuente de frames basada en 
 ## Recorrido exacto de los frames
 ### Elección de fuente
 En `test_tracker.cpp`, el argumento `camera` abre `/dev/video1` a 1280×720 y 50 fps; cualquier otro argumento se trata como ruta de archivo. Si no se pasa argumento, usa `F-22RaptorDemo2023_1080p.mp4` —relativa al directorio desde el que se ejecuta—. La selección está en `test_tracker.cpp`.
